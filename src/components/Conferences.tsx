@@ -3,6 +3,16 @@ import { InlineMath } from "react-katex";
 const Conferences = () => {
   const conferences = [
     {
+      title: (
+        <>
+          Uniqueness of the infinite volume <InlineMath math="\Phi^4" /> measure up to critical temperature
+        </>
+      ),
+      kind: "Stochastic Analysis Seminar",
+      institution: "University of Oxford",
+      date: "November 2026",
+    },
+    {
       title: "Agentic AI for Mathematics",
       kind: "AI Talk",
       institution: "RTG DFG Retreat, Bremerhaven",

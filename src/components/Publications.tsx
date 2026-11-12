@@ -5,6 +5,18 @@ import 'katex/dist/katex.min.css';
 
 const Publications = () => {
   const papers = [
+    {
+      title: () => (
+ 	<>
+	 Uniqueness of the infinite volume <InlineMath math="\Phi^4" /> measure up to critical temperature
+	</> 
+      ), 
+      authors: "Jacopo Peroni, Hendrik Weber",
+      venue: "In progress...",
+     // year: "2025",
+     // link: "#",
+     // description: "Description of the paper's key findings and impact on the research community."
+    },
    {
       title: () => (
  	<>
