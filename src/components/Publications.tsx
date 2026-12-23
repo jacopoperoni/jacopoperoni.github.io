@@ -8,13 +8,13 @@ const Publications = () => {
     {
       title: () => (
  	<>
-	 Uniqueness of the infinite volume <InlineMath math="\Phi^4" /> measure up to critical temperature
-	</> 
-      ), 
+	 Ergodicity of the infinite-volume <InlineMath math="\Phi^4_3" /> dynamics up to the critical temperature
+	</>
+      ),
       authors: "Jacopo Peroni, Hendrik Weber",
-      venue: "In progress...",
-     // year: "2025",
-     // link: "#",
+      venue: "arXiv preprint",
+      year: "2026",
+      link: "https://arxiv.org/abs/2612.37339",
      // description: "Description of the paper's key findings and impact on the research community."
     },
    {
